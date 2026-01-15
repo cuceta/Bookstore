@@ -1,3 +1,10 @@
 {
-  "/page": "app/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/categories/page": "app/categories/page.js",
+  "/categories/[category]/page": "app/categories/[category]/page.js",
+  "/checkout/page": "app/checkout/page.js",
+  "/cart/page": "app/cart/page.js",
+  "/page": "app/page.js",
+  "/search/page": "app/search/page.js"
 }

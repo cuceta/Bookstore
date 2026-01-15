@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/categories/page": "/categories",
+  "/categories/[category]/page": "/categories/[category]",
+  "/checkout/page": "/checkout",
+  "/cart/page": "/cart",
+  "/page": "/",
+  "/search/page": "/search"
+}
