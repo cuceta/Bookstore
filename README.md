@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Book Haven
 
-## Getting Started
+## Live Demo
+[BookHaven](https://bookhaven-bookstore.netlify.app/)
 
-First, run the development server:
+ 
+
+## Overview
+Book Haven is a bookstore web application that allows users to browse books, explore categories, view book details, and simulate an online shopping experience. The project focuses on front-end development, UI design, and building an interactive and responsive web application.
+
+ 
+
+## Problem
+Online bookstores can sometimes be cluttered or difficult to navigate, making it hard for users to quickly find books they are interested in. Users need a simple and visually organized platform to browse books, explore categories, and manage a shopping cart.
+
+ 
+
+## Solution
+Book Haven provides a clean and organized interface where users can:
+- Browse books
+- View book details
+- Explore categories
+- Add books to a cart
+- View cart items
+- Simulate a checkout process
+
+The goal of Book Haven is to create a simple and enjoyable online bookstore browsing experience.
+
+ 
+
+## My Role
+I developed Book Haven as a project focusing on product design, user experience, and front-end development. My work included:
+- Product planning
+- Feature planning
+- UI/UX design
+- Front-end development
+- Responsive layout design
+- Interactive components
+- Cart and checkout simulation
+
+ 
+
+## Features
+- Home page
+- Book browsing
+- Categories page
+- Book detail view
+- Add to cart functionality
+- Cart page
+- Mock checkout process
+- Search functionality
+- Filtering functionality
+- Responsive design
+- Interactive UI components
+
+ 
+
+## Tech Stack
+(Update based on what you used)
+- React
+- JavaScript
+- HTML
+- CSS
+- Git & GitHub
+
+ 
+
+## Installation
+To run this project locally:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/cuceta/BookHaven
+cd book-haven
+npm install
+npm start
